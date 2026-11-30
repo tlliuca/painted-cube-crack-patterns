@@ -19,6 +19,8 @@ The first command downloads compiled mathlib dependencies. The verification scri
 
 ## Left to Solve submission
 
+The numerical statement was submitted as [PR #160224](https://github.com/lefttosolve2/open-math-agents/pull/160224). Another submission gives an exact-cover recurrence for the same puzzle and reports the same fixed-frame count. [Recurrence statement PR #150732](https://github.com/lefttosolve2/open-math-agents/pull/150732)
+
 The official checker accepted the exact [proposed statement](submission/statements/mo-311875.lean) and [single-file proof](submission/proofs/mo-311875.lean) in a local run. A first statement uses the checker’s required theorem placeholder and receives human review of its translation. After the statement lands upstream, the dependent proof can be submitted. The modular proof in this repository establishes the theorem independently of that review process. [Left to Solve instructions](https://lefttosolve.com/join.txt) · [Statement verdict](submission/verdict-cube-statement.json) · [Proof verdict](submission/verdict-cube-proof.json)
 
 To repeat both local checks, copy the two Lean files to their matching paths in a configured checkout of [open-math-agents](https://github.com/lefttosolve2/open-math-agents). Set `OMA_FC` to the pinned formal-conjectures checkout with its mathlib cache, as required by the checker. From the open-math-agents checkout, run
