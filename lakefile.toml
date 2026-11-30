@@ -1,0 +1,33 @@
+name = "painted_cube"
+version = "1.0.0"
+defaultTargets = ["PaintedCubeProof"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "PaintedCubeProof"
+# In dependency order so the verifier can bound peak memory on modest machines.
+roots = [
+  "PaintedCore",
+  "PaintedLookup",
+  "PaintedNumeric",
+  "CubeBase",
+  "SourceCoords",
+  "OriginalStack",
+  "VisibleEnds",
+  "IndexCore",
+  "PortGeometry",
+  "ArithmeticRow",
+  "StockCensusFast",
+  "SourceBridge",
+  "CubeSemantics",
+  "SparseDense",
+  "Indexed",
+  "DenseStage",
+  "CubeCount",
+  "PhysicalResult",
+  "PaintedCubeProof"
+]

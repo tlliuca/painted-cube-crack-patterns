@@ -1,0 +1,10 @@
+Painted cube reassemblies
+Solution and formalization credited to @tlliuca, with OpenAI Codex (gpt-6.2-astra).
+Original source code in this project is provided under the Apache License, Version 2.0.
+
+Allen O'Hara posed "A Spatial-Orientation Counting Problem" on MathOverflow,
+October 2, 2018: https://mathoverflow.net/questions/311875/a-spatial-orientation-counting-problem
+The original question and its comments are licensed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+The problem description here is a paraphrase and the formal model explicitly
+uses the rotation-separated convention permitted in the source.
